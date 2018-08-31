@@ -6,6 +6,8 @@ By that moment, I believe, the programmers of this activator is going to do whic
 
 ![](http://www.kmspicoofficial.info/img/How%20to%20Activate%20Windows%20with%20KMSpico.png)
 
+[http://www.kmspicoofficial.info/img/How%20to%20Activate%20Windows%20with%20KMSpico.png](http://www.kmspicoofficial.info/img/How%20to%20Activate%20Windows%20with%20KMSpico.png)
+
 All you need is a connection with all the KMS server;
 
 Whenever the KMS server Does Not Do the Job, you Just Will Need to reactivate Also It's Going to Soon Be Ok;
